@@ -814,7 +814,7 @@ require_heading "specs/_template.md" "## Goals"
 require_heading "decisions/adr_template.md" "## Decision"
 require_heading "research/_template-memo.md" "## Findings"
 
-if grep -RIn --exclude-dir .git --exclude-dir node_modules $'\t' . >/dev/null 2>&1; then
+if grep -RIn --exclude-dir .git --exclude-dir node_modules --exclude-dir .company-os $'\t' . >/dev/null 2>&1; then
   echo "[lint] tab characters found in repo (prefer spaces)"
   fail=1
 fi

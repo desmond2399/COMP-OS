@@ -38,3 +38,12 @@ If you don’t know the correct move:
 - Skills must be **structured**, **re-usable**, and **portable** across repos.
 - Skills must include required inputs/outputs and command references (`.cursor/skills/commands.md`).
 
+<!-- company-os:installed -->
+## Company OS overlay installed
+This repo includes the Company OS overlay. Artifacts live under `/docs`, `/specs`, `/tickets`, `/decisions`, `/research`, `/ux`, `/cx`, `/marketing`, `/sales`, `/analytics`.
+
+Next steps:
+- Run `bash scripts/ci.sh`
+- Execute `/tickets/000-bootstrap.md`
+<!-- /company-os:installed -->
+
